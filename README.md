@@ -2,7 +2,7 @@
 
 Self-guided analysis and growth recommendations for [Pocket](https://heypocket.com), an AI voice recorder with a Pro subscription.
 
-**[View the proposal](https://kcaseymei.github.io/pocket-growth-proposal/)** · Draft, updated December 15, 2026
+**[View the proposal](https://kcaseymei.github.io/pocket-growth-proposal/)**
 
 ## The question
 
